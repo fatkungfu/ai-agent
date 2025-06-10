@@ -14,7 +14,7 @@ An intelligent calculator application that combines a command-line calculator wi
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/fatkungfu/ai-agent.git
 cd ai-agent
 ```
 
@@ -83,11 +83,3 @@ python calculator/tests.py
   - `tests.py` - Unit tests
 - `functions/` - AI assistant helper functions
 - `main.py` - AI assistant entry point
-
-## License
-
-[Your chosen license]
-
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
